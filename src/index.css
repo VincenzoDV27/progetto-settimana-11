@@ -1,0 +1,118 @@
+[data-bs-theme='light'] {
+  --epify-panel: #f0e8d2;
+  --epify-accent: #8a6100;
+  --epify-track: #cfc3a0;
+  --bs-body-bg: #faf6ea;
+  --bs-body-color: #1f1b10;
+  --bs-body-color-rgb: 31, 27, 16;
+  --bs-emphasis-color: #1f1b10;
+  --bs-emphasis-color-rgb: 31, 27, 16;
+  --bs-secondary-color: #5f5640;
+  --bs-border-color: #ddd2b5;
+}
+
+[data-bs-theme='light'] .card {
+  --bs-card-bg: #fffdf7;
+}
+
+[data-bs-theme='light'] .btn-outline-warning {
+  --bs-btn-color: var(--epify-accent);
+  --bs-btn-border-color: var(--epify-accent);
+}
+
+[data-bs-theme='dark'] {
+  --epify-panel: #0d0d0d;
+  --epify-accent: #ffd60a;
+  --epify-track: #4a4a4a;
+  --bs-body-bg: #181818;
+  --bs-body-color: #f5f5f5;
+  --bs-body-color-rgb: 245, 245, 245;
+}
+
+[data-bs-theme='dark'] .card {
+  --bs-card-bg: #242424;
+}
+
+.app-nav,
+.app-player {
+  background-color: var(--epify-panel);
+}
+
+.app-nav .nav-link.active {
+  color: var(--epify-accent);
+}
+
+.app-logo {
+  fill: var(--epify-accent);
+}
+
+.app-player {
+  border-top: 1px solid var(--bs-border-color);
+}
+
+/* colore di evidenza: giallo sul tema scuro, ambra su quello chiaro */
+.app-accent {
+  --bs-btn-color: var(--epify-accent);
+  --bs-btn-hover-color: var(--epify-accent);
+  --bs-btn-active-color: var(--epify-accent);
+  color: var(--epify-accent);
+}
+
+.app-time {
+  font-size: 0.75rem;
+}
+
+.app-link {
+  color: var(--bs-secondary-color);
+  text-decoration: none;
+}
+
+.app-link:hover {
+  color: var(--bs-emphasis-color);
+}
+
+.app-track-number {
+  min-width: 1.5rem;
+}
+
+/* barra sottile per avanzamento e volume */
+.app-slider {
+  appearance: none;
+  min-width: 0;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    var(--epify-accent) var(--filled),
+    var(--epify-track) var(--filled)
+  );
+  cursor: pointer;
+}
+
+.app-slider:disabled {
+  cursor: default;
+}
+
+.app-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--epify-accent);
+}
+
+.app-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--epify-accent);
+}
+
+.app-slider:disabled::-webkit-slider-thumb {
+  visibility: hidden;
+}
+
+.app-slider:disabled::-moz-range-thumb {
+  visibility: hidden;
+}
